@@ -3,6 +3,13 @@
 // Remove or replace this sample entry when you are ready to publish your own story.
 window.journalEntries = [
   {
+    date: "2026-12-7",
+    title: "Preparing The Stock",
+    paragraphs: [
+      "This week, I collected two boxes of books from donation locations! The community response has been incredible, and I am so grateful. Today, I will pick up some free pallets and get them into the basement to prepare for sorting and cataloging. The project is coming together! Tomorrow will be some outreach to programs I could work with to get get books into the hands of underserved readers. I'm so excited to see this project continue to grow!"
+    ]
+  },
+  {
     date: "2026-11-17",
     title: "Making Progress",
     paragraphs: [
