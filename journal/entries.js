@@ -3,6 +3,13 @@
 // Remove or replace this sample entry when you are ready to publish your own story.
 window.journalEntries = [
   {
+    date: "2026-12-29",
+    title: "The Collection Haul",
+    paragraphs: [
+      "This month has been an amzing turnout for book donations. I'm so proud of my community, and how they showed out! Total cataloged books so far are 521, including 15 coloring and activity books. The collection has extensive adult fiction, young adult fiction, and kid's books. There are a handful of nonfiction titles, but the majority is fiction. I'm ready to distribute this collection to the community I hope to work with, and I hope it's a success!"
+    ]
+  },
+  {
     date: "2026-12-7",
     title: "Preparing The Stock",
     paragraphs: [
